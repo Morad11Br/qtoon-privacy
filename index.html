@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – QToon</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #0075ff;
+      --accent-light: #e8f1ff;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --radius: 12px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #0075ff 0%, #00c6ff 100%);
+      color: #fff;
+      padding: 60px 24px 48px;
+      text-align: center;
+    }
+
+    header .logo {
+      width: 80px;
+      height: 80px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(8px);
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    header .badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 6px 16px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      border: 1px solid rgba(255,255,255,0.35);
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Table of contents ── */
+    .toc {
+      background: var(--accent-light);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+
+    .toc h2 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .toc ol {
+      padding-left: 20px;
+    }
+
+    .toc li {
+      margin: 6px 0;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    section {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 32px;
+      margin-bottom: 24px;
+      scroll-margin-top: 24px;
+    }
+
+    section h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent-light);
+    }
+
+    section h2 .icon {
+      width: 36px;
+      height: 36px;
+      background: var(--accent-light);
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    section h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 20px 0 8px;
+      color: var(--text);
+    }
+
+    section p {
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    section p:last-child { margin-bottom: 0; }
+
+    section ul, section ol {
+      padding-left: 20px;
+      color: #374151;
+    }
+
+    section li {
+      margin: 6px 0;
+    }
+
+    /* ── Highlight boxes ── */
+    .highlight {
+      background: var(--accent-light);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+      color: #1e40af;
+      border: 1px solid #bfdbfe;
+    }
+
+    .warn {
+      background: #fffbeb;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .contact-item:hover {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .contact-item .ci-icon {
+      font-size: 22px;
+      width: 40px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item .ci-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .contact-item .ci-value {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* ── Table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: var(--accent-light);
+      color: #1e40af;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: #374151;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #f9fafb; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer strong { color: var(--text); }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.6rem; }
+      section { padding: 22px 18px; }
+      main { padding: 28px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════ HEADER ════════════════════ -->
+<header>
+  <div class="logo">📖</div>
+  <h1>Privacy Policy</h1>
+  <p>QToon – Manga Reader &amp; Downloader</p>
+  <span class="badge">Last updated: June 23, 2026</span>
+</header>
+
+<!-- ════════════════════ MAIN ════════════════════ -->
+<main>
+
+  <!-- Table of Contents -->
+  <div class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#information-collected">Information We Collect</a></li>
+      <li><a href="#advertising">Advertising &amp; Third-Party SDKs</a></li>
+      <li><a href="#downloads">Downloaded Content</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#data-retention">Data Retention</a></li>
+      <li><a href="#your-rights">Your Rights</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. Overview -->
+  <section id="overview">
+    <h2><span class="icon">📋</span> 1. Overview</h2>
+    <p>
+      Welcome to <strong>QToon</strong>, a manga reader and downloader application. This Privacy
+      Policy explains how we handle information when you use the QToon app on your Android device.
+    </p>
+    <p>
+      We are committed to protecting your privacy. QToon does not require account registration,
+      does not collect your name, email, or personal identifiers directly, and stores your
+      reading preferences and downloaded content entirely on your own device.
+    </p>
+    <div class="highlight">
+      By using QToon, you agree to the practices described in this Privacy Policy. If you do not
+      agree, please discontinue use of the app.
+    </div>
+  </section>
+
+  <!-- 2. Information Collected -->
+  <section id="information-collected">
+    <h2><span class="icon">🔍</span> 2. Information We Collect</h2>
+
+    <h3>2.1 Information We Do NOT Collect</h3>
+    <ul>
+      <li>Your name, email address, or phone number</li>
+      <li>Account credentials of any kind</li>
+      <li>Location data</li>
+      <li>Contacts or call logs</li>
+      <li>Camera or microphone data</li>
+    </ul>
+
+    <h3>2.2 Information Collected Automatically</h3>
+    <p>
+      The following data may be collected automatically by third-party advertising SDKs integrated
+      into the app (see Section 3):
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Collected by</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Android Advertising ID (AAID)</td>
+          <td>Ad targeting &amp; frequency capping</td>
+          <td>AppLovin MAX, Meta Audience Network</td>
+        </tr>
+        <tr>
+          <td>App interactions (ad clicks, impressions)</td>
+          <td>Ad performance measurement</td>
+          <td>AppLovin MAX, Meta Audience Network</td>
+        </tr>
+        <tr>
+          <td>Device model, OS version, language</td>
+          <td>Ad compatibility &amp; delivery</td>
+          <td>AppLovin MAX</td>
+        </tr>
+        <tr>
+          <td>IP address (approximate location)</td>
+          <td>Regional ad targeting</td>
+          <td>AppLovin MAX, Meta Audience Network</td>
+        </tr>
+        <tr>
+          <td>Crash reports &amp; diagnostics</td>
+          <td>App stability</td>
+          <td>Android / Google Play</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>2.3 On-Device Data (Not Transmitted)</h3>
+    <p>The following data is stored locally on your device only and is never sent to our servers:</p>
+    <ul>
+      <li>Reading history and progress</li>
+      <li>Library (favourited manga)</li>
+      <li>App preferences (theme, language, reading direction)</li>
+      <li>Downloaded manga chapters</li>
+    </ul>
+  </section>
+
+  <!-- 3. Advertising -->
+  <section id="advertising">
+    <h2><span class="icon">📢</span> 3. Advertising &amp; Third-Party SDKs</h2>
+    <p>
+      QToon is a free app supported by advertising. We use the following third-party advertising
+      networks. Each has its own privacy policy and data practices that are independent of ours.
+    </p>
+
+    <h3>3.1 AppLovin MAX</h3>
+    <p>
+      AppLovin MAX is our primary mediation platform. It may display banner ads, interstitial ads,
+      rewarded ads, and app open ads within the app.
+    </p>
+    <ul>
+      <li><strong>Privacy Policy:</strong> <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">https://www.applovin.com/privacy/</a></li>
+      <li><strong>Opt-out:</strong> You can opt out of personalised ads via your device's
+        <em>Settings → Privacy → Ads → Opt out of Ads Personalisation</em>.</li>
+    </ul>
+
+    <h3>3.2 Meta Audience Network (Facebook Ads)</h3>
+    <p>
+      Meta Audience Network serves ads through AppLovin's mediation layer.
+    </p>
+    <ul>
+      <li><strong>Privacy Policy:</strong> <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">https://www.facebook.com/privacy/policy/</a></li>
+      <li><strong>Ad preferences:</strong> <a href="https://www.facebook.com/adpreferences/" target="_blank" rel="noopener">https://www.facebook.com/adpreferences/</a></li>
+    </ul>
+
+    <h3>3.3 Ad Types Shown</h3>
+    <ul>
+      <li><strong>Banner ads</strong> – displayed persistently at the bottom of browse, library, and history screens</li>
+      <li><strong>Interstitial ads</strong> – full-screen ads shown when opening or completing a chapter</li>
+      <li><strong>App Open ads</strong> – shown when returning to the app from the background</li>
+      <li><strong>MREC ads (300×250)</strong> – displayed on the manga detail page</li>
+    </ul>
+
+    <div class="warn">
+      ⚠️ We do not control the content of third-party advertisements. If you encounter an
+      inappropriate ad, please contact us so we can investigate.
+    </div>
+  </section>
+
+  <!-- 4. Downloads -->
+  <section id="downloads">
+    <h2><span class="icon">⬇️</span> 4. Downloaded Content</h2>
+    <p>
+      QToon allows you to download manga chapters for offline reading. All downloaded files are
+      stored in your device's private app storage directory and are accessible only to the QToon
+      app. We do not upload, transmit, or back up downloaded content to any server.
+    </p>
+    <p>
+      Downloaded content is removed when you uninstall the app or manually delete it from within
+      the app. We are not responsible for the copyright status of content you choose to download —
+      please ensure you have the right to download any content you access through the app.
+    </p>
+  </section>
+
+  <!-- 5. Children -->
+  <section id="children">
+    <h2><span class="icon">👶</span> 5. Children's Privacy</h2>
+    <p>
+      QToon is not directed at children under the age of <strong>13</strong> (or the applicable
+      age of digital consent in your jurisdiction). We do not knowingly collect personal
+      information from children. If you believe a child has provided personal data through our app,
+      please contact us and we will take prompt action to delete it.
+    </p>
+    <p>
+      Parents and guardians are encouraged to supervise their children's use of the app, as manga
+      content may include material suitable only for older audiences.
+    </p>
+  </section>
+
+  <!-- 6. Data Retention -->
+  <section id="data-retention">
+    <h2><span class="icon">🗄️</span> 6. Data Retention</h2>
+    <p>
+      Since QToon does not operate servers or user accounts, we do not retain any personal data
+      ourselves. Data held by third-party advertising SDKs is governed by their respective
+      retention policies. On-device data (reading history, preferences, downloads) is retained
+      until you clear the app's data or uninstall the app.
+    </p>
+  </section>
+
+  <!-- 7. Your Rights -->
+  <section id="your-rights">
+    <h2><span class="icon">⚖️</span> 7. Your Rights</h2>
+    <p>Depending on your location, you may have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> – request information about data collected about you by third-party SDKs</li>
+      <li><strong>Deletion</strong> – request deletion of your data from third-party ad networks</li>
+      <li><strong>Opt-out</strong> – opt out of personalised advertising at any time via device settings</li>
+      <li><strong>Portability</strong> – export on-device data (reading history) by using the app's built-in backup feature</li>
+    </ul>
+    <p>
+      To opt out of personalised ads on Android: <em>Settings → Google → Ads → Delete advertising ID</em>
+      (Android 12+) or <em>Opt out of Ads Personalisation</em> (earlier versions).
+    </p>
+  </section>
+
+  <!-- 8. Changes -->
+  <section id="changes">
+    <h2><span class="icon">🔄</span> 8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the
+      <strong>Last updated</strong> date at the top of this page. Continued use of the app after
+      any changes constitutes your acceptance of the new policy. We encourage you to review this
+      page periodically.
+    </p>
+  </section>
+
+  <!-- 9. Contact -->
+  <section id="contact">
+    <h2><span class="icon">✉️</span> 9. Contact Us</h2>
+    <p>
+      If you have any questions, concerns, or requests regarding this Privacy Policy or the data
+      practices of QToon, please reach out to us:
+    </p>
+    <div class="contact-card">
+      <a class="contact-item" href="mailto:support@myqtoon.com">
+        <span class="ci-icon">📧</span>
+        <div>
+          <span class="ci-label">Email</span>
+          <span class="ci-value">support@myqtoon.com</span>
+        </div>
+      </a>
+      <div class="contact-item">
+        <span class="ci-icon">📱</span>
+        <div>
+          <span class="ci-label">App</span>
+          <span class="ci-value">QToon – Manga Reader &amp; Downloader</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="ci-icon">🏷️</span>
+        <div>
+          <span class="ci-label">Package ID</span>
+          <span class="ci-value">com.myqtoonmanga.readeranddownloader</span>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top: 16px; font-size: 0.9rem; color: #6b7280;">
+      We aim to respond to all privacy-related enquiries within <strong>7 business days</strong>.
+    </p>
+  </section>
+
+</main>
+
+<!-- ════════════════════ FOOTER ════════════════════ -->
+<footer>
+  <p>© 2026 <strong>QToon</strong>. All rights reserved.</p>
+  <p style="margin-top: 6px;">QToon – Manga Reader &amp; Downloader &nbsp;|&nbsp; com.myqtoonmanga.readeranddownloader</p>
+</footer>
+
+</body>
+</html>
